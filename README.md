@@ -7,6 +7,8 @@ End-to-end data mining project on the **IBM Telco Customer Churn** dataset (`7,0
 - **Association Rules:** Apriori (`support`, `confidence`, `lift`)
 - **Interactive GUI:** Built with Streamlit (`app.py`)
 
+**Live app:** https://omar-telecom-churn-mining.streamlit.app
+
 ## Dataset
 - Included locally as `Telco-Customer-Churn.csv` (raw) and `telco_clean.csv` (cleaned).
 - Public IBM source URL: https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv
